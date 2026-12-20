@@ -12,12 +12,12 @@ plugins {
 
 android {
     namespace = "org.lineageos.twelve"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "org.lineageos.twelve"
         minSdk = 30
-        targetSdk = 36
+        targetSdk = 37
         // Read versionCode from GitHub Actions, default to 1 if not found
         versionCode = if (project.hasProperty("versionCode")) project.property("versionCode").toString().toInt() else 1
         // Read versionName from GitHub Actions, default to "1.0" if not found
